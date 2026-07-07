@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A stylized UNO card centred in the adaptive-icon safe zone. -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-12">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M39,30 h30 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-30 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z" />
+        <!-- red oval badge -->
+        <path
+            android:fillColor="#D32F2F"
+            android:pathData="M54,36 C64,36 70,44 70,54 C70,64 64,72 54,72 C44,72 38,64 38,54 C38,44 44,36 54,36 z" />
+    </group>
+</vector>
